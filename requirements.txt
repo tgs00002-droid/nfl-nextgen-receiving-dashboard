@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+nfl_data_py
+requests
+rapidfuzz
+lxml
+beautifulsoup4
